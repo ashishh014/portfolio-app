@@ -79,7 +79,7 @@ function App() {
         <Element name="profile">
           <div className="text-center mb-5">
             <Image
-              src="WhatsApp Image 2025-09-18 at 19.05.50.jpeg"
+              src="src/IMG_8306.jpg"
               roundedCircle
               style={{
                 width: "160px",
@@ -214,24 +214,24 @@ function App() {
               <Row xs={1} sm={2} md={3} className="g-4 mt-3">
                 {[
                   {
-                    title: "Java Certification",
-                    img: "/certificates/java.jpg",
+                    title: "Certified By Coursera",
+                    img: "src/A1.png",
                   },
                   {
-                    title: "Python Certification",
-                    img: "/certificates/python.jpg",
+                    title: "Certified By Redhat",
+                    img: "src/A4.png",
                   },
                   {
-                    title: "SQL & DBMS Certification",
-                    img: "/certificates/sql.jpg",
+                    title: "Certified By Coursera",
+                    img: "src/A2.png",
                   },
                   {
-                    title: "Web Development",
-                    img: "/certificates/web.jpg",
+                    title: "Certified By Eduskills",
+                    img: "src/A3.png",
                   },
                   {
-                    title: "Bootstrap Training",
-                    img: "/certificates/bootstrap.jpg",
+                    title: "Certified By Coursera",
+                    img: "src/A5.png",
                   },
                 ].map((cert, i) => (
                   <Col key={i}>
